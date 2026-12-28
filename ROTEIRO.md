@@ -2,7 +2,7 @@
 
 📌 Base: Goiânia (GO)
 
-_Última revisão: 19/12/2026 — itens vencidos são removidos a cada atualização._
+_Última revisão: 28/12/2026 — itens vencidos são removidos a cada atualização._
 
 ## 📍 Sem data específica (com período de funcionamento)
 
@@ -35,3 +35,4 @@ _Última revisão: 19/12/2026 — itens vencidos são removidos a cada atualiza�
 | **Famu** | _a pesquisar_ | Participa do Festival Gastronômico Curta Mais |
 | **1929 Trattoria Moderna** | Al. Ricardo Paranhos, 955, Setor Marista | Italiana. 1º lugar entre as cantinas no Prêmio Curta Mais 2026 (voto popular) |
 | **Cantina San Marco** | Rua 9, 1824, Setor Marista | Italiana clássica. Eleita a melhor para ir a dois no Curta Mais 2025 |
+| 🍔 **Bravo BBQ Burger**: hamburgueria autoral, burger na grelha | _endereço a confirmar_ | Ter a dom, 18h30–23h30. Happy hour com chope em dobro (Dobradinha) até 20h. **Bravo Festival**, de ter a qui, com menus completos a partir de R$45. Pet friendly. Mesas para grupos de até 14 pessoas. **Fim de ano:** fecha 31/12 e 01/01. Fonte: @bravobbq |
